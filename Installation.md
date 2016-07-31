@@ -1,5 +1,3 @@
-# Installation
-
 Install the package via the composer require command:
 
     composer require brotzka/laravel-dotenv-editor
