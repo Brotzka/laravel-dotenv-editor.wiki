@@ -4,7 +4,7 @@
 * [setBackupPath](https://github.com/Brotzka/laravel-dotenv-editor/wiki/_setBackupPath)
 * [keyExists](https://github.com/Brotzka/laravel-dotenv-editor/wiki/_keyExists)
 * [getValue](https://github.com/Brotzka/laravel-dotenv-editor/wiki/_getValue)
-* setAutoBackup
+* [setAutoBackup](https://github.com/Brotzka/laravel-dotenv-editor/wiki/_setAutoBackup)
 * AutoBackupEnabled
 * createBackup
 * restoreBackup
