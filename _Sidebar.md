@@ -1,3 +1,5 @@
+# Functions
+
 * getBackupPath
 * setBackupPath
 * keyExists
