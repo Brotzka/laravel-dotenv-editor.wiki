@@ -1,9 +1,9 @@
 In this section:
 - Update
 - Installation
--- Composer require
--- Manually
--- After installation
+    - Composer require
+    - Manually
+    - After installation
 - Config
 - Views
 - Additional middleware
