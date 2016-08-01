@@ -1,6 +1,6 @@
 # Functions
 
-* getBackupPath
+* [getBackupPath](https://github.com/Brotzka/laravel-dotenv-editor/wiki/_getBackupPath)
 * setBackupPath
 * keyExists
 * getValue
