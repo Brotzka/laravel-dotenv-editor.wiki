@@ -52,11 +52,11 @@ Add the following line to your `config/app.php` aliases:
 
 Finally you have to publish the config file and view via:
 
-    php artisan vendor:publish
+    php artisan vendor:publish --provider="Brotzka\DotenvEditor\DotenvEditorServiceProvider"
 
 After an Update, maybe you have to force publish:
 
-    php artisan vendor:publish --force
+    php artisan vendor:publish --provider="Brotzka\DotenvEditor\DotenvEditorServiceProvider" --force
 
 Be careful, this will overwrite all your published files! It's always better to delete the ```config/dotenveditor.php```file manually and then run the ```php artisan vendor:publish``` command than to run the force version.
 
