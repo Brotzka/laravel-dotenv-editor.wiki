@@ -11,7 +11,7 @@
 * getBackupVersions
 * getBackupFile
 * deleteBackup
-* getContent
+* [getContent](https://github.com/Brotzka/laravel-dotenv-editor/wiki/_getContent)
 * getAsJson
 * changeEnv
 * addData
