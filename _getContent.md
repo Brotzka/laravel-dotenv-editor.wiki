@@ -4,7 +4,7 @@ Returns the content of the given backup or the current .env.
 $env = new DotenvEditor();
 $output = $env->getContent();
 
-foreach ($data as $key => $value) {
-  echo $key . '-' . $value
+foreach ($output as $key => $value) {
+  echo $key . '-' . $value;
 }
 ```
