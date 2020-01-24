@@ -4,6 +4,6 @@ Returns the value for the given key. If the key does not exist, it throws a new 
     try{
         $value = $env->getValue("TESTKEY");
         echo $value;
-    }(catch DotEnvException $e){
+    }catch (DotEnvException $e){
         echo $e->getMessage();
     }
