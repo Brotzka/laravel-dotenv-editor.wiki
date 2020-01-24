@@ -2,5 +2,5 @@ Returns the given .env as JSON array containing all entries as object with key a
 
 ```php 
 $env = new DotenvEditor(); 
-echo $env->envToJson($this->getContent());
+echo $env->envAsJson($this->getContent());
 ```
